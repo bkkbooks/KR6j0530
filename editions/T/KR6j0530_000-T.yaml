@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0530/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1299.xml
+    old_id: T21n1299
+hash: sha256:288dd6b8b3d6ebdc88a229eb487c010b9b6fedb6f7fee2079796bf22c083bbb8
