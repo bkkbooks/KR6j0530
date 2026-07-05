@@ -25,11 +25,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0530_000.yaml, hash: 'sha256:288dd6b8b3d6ebdc88a229eb487c010b9b6fedb6f7fee2079796bf22c083bbb8'}
-  - {seq: 1, filename: KR6j0530_001.yaml, hash: 'sha256:3b8ed7fcd7ddcc1bfb89d8d970a395ba46c022901bd73999e35ec779e26dc275'}
-  - {seq: 2, filename: KR6j0530_002.yaml, hash: 'sha256:c310d1e15d33e03057fdb1ce54b815895b084803d85942c5c77f5aa9bce44a43'}
+  - {seq: 1, filename: KR6j0530_001.yaml, hash: 'sha256:23389b024355a39694cead08689a12ab8a764e5fc202c9bfaceafdc6ae8bdccf'}
+  - {seq: 2, filename: KR6j0530_002.yaml, hash: 'sha256:f3fb09ac2ece7c392517929502b1a87295d9c2c58bc69c7890fe9071dacacfdf'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0530_001.markers.yaml, hash: 'sha256:6b220368f708fbf368159c69236f5f5e9a7468052bbd56054aa74ae01f11a94b'}
-  - {seq: 2, role: markers, filename: assets/KR6j0530_002.markers.yaml, hash: 'sha256:8734da2cde1e2065b44c36540b690d5ab1182d0629b5eed37801eb187e7736a6'}
+  - {seq: 0, role: markers, filename: assets/KR6j0530_000.markers.yaml, hash: 'sha256:87a243b275c3d7e585aef9eeaf758cd200c5cabc926ddf1fc7d5d920e024ab23'}
+  - {seq: 1, role: markers, filename: assets/KR6j0530_001.markers.yaml, hash: 'sha256:6c0718d836b1d22f3631cb415b8a4e084164a557de9b0c13bd8588c23720b99b'}
+  - {seq: 2, role: markers, filename: assets/KR6j0530_002.markers.yaml, hash: 'sha256:f1c434e48ac4dec9b19f083e11262f02dde6a12ae95d9bdc2a6001633d88dcb2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -305,7 +306,4 @@ table_of_contents:
   label: 釋大白所在八方天上地下吉凶法
   type: mulu
   level: 1
-hash: sha256:fa72ab5e326daaccc5dcad756fb65c460fab4ffee8c2bf68957d9502933f5ef7
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f9b5293f6b5873b0b8a08f01c51763c0cd097285f5e8df42f4e45f880c21469d
