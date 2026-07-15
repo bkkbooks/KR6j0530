@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0530/v1
 canonical_location: https://kanripo.org/bkk/KR6j0530/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經
   identifiers:
@@ -25,12 +25,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0530_000.yaml, hash: 'sha256:288dd6b8b3d6ebdc88a229eb487c010b9b6fedb6f7fee2079796bf22c083bbb8'}
-  - {seq: 1, filename: KR6j0530_001.yaml, hash: 'sha256:23389b024355a39694cead08689a12ab8a764e5fc202c9bfaceafdc6ae8bdccf'}
-  - {seq: 2, filename: KR6j0530_002.yaml, hash: 'sha256:f3fb09ac2ece7c392517929502b1a87295d9c2c58bc69c7890fe9071dacacfdf'}
+  - {seq: 1, filename: KR6j0530_001.yaml, hash: 'sha256:4f7476e546aa36458b744e2041fbdf7fca6296e81ea2ab254b14bcdb7ae7c78f'}
+  - {seq: 2, filename: KR6j0530_002.yaml, hash: 'sha256:47c9e23d2e33cb8f09fc80e1eb4e6ce5c8b19a9eddf398564e3a088bac3937e6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0530_000.markers.yaml, hash: 'sha256:87a243b275c3d7e585aef9eeaf758cd200c5cabc926ddf1fc7d5d920e024ab23'}
-  - {seq: 1, role: markers, filename: assets/KR6j0530_001.markers.yaml, hash: 'sha256:6c0718d836b1d22f3631cb415b8a4e084164a557de9b0c13bd8588c23720b99b'}
-  - {seq: 2, role: markers, filename: assets/KR6j0530_002.markers.yaml, hash: 'sha256:f1c434e48ac4dec9b19f083e11262f02dde6a12ae95d9bdc2a6001633d88dcb2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0530_001.markers.yaml, hash: 'sha256:d458acc39c2ecc080e1f9294dd53086ede4bea839fff790133e8358d057b52d0'}
+  - {seq: 2, role: markers, filename: assets/KR6j0530_002.markers.yaml, hash: 'sha256:4722f5c2ebef89349ce3a7c5627fecb0e3431e13cedb3571d8e5104e1a8771e6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -306,4 +306,7 @@ table_of_contents:
   label: 釋大白所在八方天上地下吉凶法
   type: mulu
   level: 1
-hash: sha256:f9b5293f6b5873b0b8a08f01c51763c0cd097285f5e8df42f4e45f880c21469d
+hash: sha256:4edf8814c787dff923ac5cc9f9bb2edf2beb8509bcc5ead1021081a0e4dbd681
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
